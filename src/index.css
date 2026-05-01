@@ -1,0 +1,67 @@
+.container {
+  text-align: center;
+  padding: 40px;
+}
+.container h1{
+  font-size: 50px;
+}
+.container p{
+  color: gray;
+  font-size: 20px;
+}
+.container h1 p{
+  color: chocolate;
+}
+
+.container {
+  text-align: center;
+  padding: 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 ustun */
+  column-gap: 2px;
+  gap: 10px;
+  margin-top: 30px;
+  justify-items: center;
+}
+
+/* MUHIM: grid3 va grid4 ni row emas container qilib beramiz */
+.grid3,
+.grid4 {
+  display: contents; /* hammasini bitta grid ichiga qo‘shadi */
+}
+
+.card {
+  text-align: center;
+  gap: 2px;
+}
+
+.card img {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 10px;
+}
+
+.card h2 {
+  margin-top: 10px;
+  font-size: 28px;
+}
+
+.card img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 10px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+}
+
+/* hover bo‘lganda kattalashadi */
+.card img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+.container h1 span {
+  color: chocolate;
+}
